@@ -8,6 +8,23 @@ et ce projet adhère à [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Inédit]
 
+#### 🚀 Ajouts
+
+### 🐛 Corrections
+
+- Corrige les warnings sur les versions python
+- Corrige les warnings HTML XSS warning (avec DomSanitizer.bypassSecurityTrustHtml)
+
+### 🔄 Changements
+
+- Mise à jour de la LICENCE dans pyproject.toml
+- Mise à jour des appels vers Taxhub pour utiliser le taxhub interne
+- Mise à jour des chemins de traduction
+- Nettoyage du code inutilisé
+- Mise à jour du dossier des assets
+- Suppression du champ id_droit dans backend/gn_module_conservation_strategy/migrations/data/data.sql (champ supprimé)
+- Suppression de BibNoms dans blueprint.py (table supprimée)
+- Suppression del'appel TMedias.supprime (champ supprimé)
 
 ## [0.5.0] - 2024-08-20
 
