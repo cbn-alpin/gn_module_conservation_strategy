@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+#### 🚀 Added
+
+### 🐛 Fixed
+
+- Fix python version warnings
+- Fix HTML XSS warning (using DomSanitizer.bypassSecurityTrustHtml)
+
+### 🔄 Changed
+
+- Update LICENCE declaration in pyproject.toml
+- Update Taxhub api calls to use internal taxhub
+- Update translation path
+- Remove unused code
+- Update assets folder path
+- Remove id_droit field in backend/gn_module_conservation_strategy/migrations/data/data.sql (deleted field)
+- Remove BibNoms in blueprint.py (deleted table)
+- Remove TMedias.supprime call (deleted field)
+
 ## [0.5.0] - 2024-08-20
 
 ### Added

@@ -34,11 +34,11 @@ export class ConfigService {
   }
 
   getTaxHubBackendUrl() {
-    return `${this.config.API_TAXHUB}`;
+    return `${this.config.API_ENDPOINT}/taxhub`;
   }
 
   getTaxHubFrontendUrl() {
-    return `${this.config.API_TAXHUB}`.replace('/api', '/');
+    return `${this.config.API_ENDPOINT}/taxhub`.replace('/api', '/');
   }
 
   getPriorityFloraBackendUrl() {
